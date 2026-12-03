@@ -5,7 +5,6 @@ plugins {
 
 android {
     namespace = "io.github.paulf707code.pmm"
-    kotlin
     signingConfigs {
         getByName("debug") {
             storeFile = rootProject.file("debug.keystore")
