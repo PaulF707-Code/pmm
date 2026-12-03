@@ -35,10 +35,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onStart() {
         super.onStart()
-        AudioEngine.start(this)
+//        AudioEngine.start(this)
     }
 
-    override fun onStop() {
+//    override fun onStop() {
         AudioEngine.stop()
         super.onStop()
     }
