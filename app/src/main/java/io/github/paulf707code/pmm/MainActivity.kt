@@ -38,8 +38,8 @@ class MainActivity : ComponentActivity() {
 //        AudioEngine.start(this)
     }
 
-//    override fun onStop() {
-        AudioEngine.stop()
+    override fun onStop() {
+//        AudioEngine.stop()
         super.onStop()
     }
 }
